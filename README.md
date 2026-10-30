@@ -58,6 +58,7 @@
   - [State-Space Control Systems - UoUtah)](http://www.telerobotics.utah.edu/index.php/StateSpaceControl)
   - [Control Systems 1 - ETH Zurich](https://www.youtube.com/playlist?list=PLzn6LN6WhlN1OqX0ratNByEat1CtI0U7r)
   - [Control Systems 2 - ETH Zurich](https://www.youtube.com/playlist?list=PLzn6LN6WhlN1Sw3ECS9DHNU3TgDqzfrMB)
+  - [ECE486 Control Systems Fa2023 - UIUC](https://courses.grainger.illinois.edu/ece486/fa2026/documentation/lectures/) ([Video lectures](https://mediaspace.illinois.edu/channel/ECE+486+2023+Fall/310347232))
   - [ME210/EECS210 Linear Multivariable Control Sp2020 - UC Merced](https://www.youtube.com/playlist?list=PL-euleXgwWUMlb1_sko1jZ-b5fNVhdC3D)
   - [ME212 Advanced Controls - Robustness and Optimality (Fall2019) - UC Merced](https://www.youtube.com/playlist?list=PL-euleXgwWUOPnOvHPDBHihWQ7Rf9ybYV)
   - [ENGR487 Digital Control (2014W)](https://www.youtube.com/playlist?list=PLJzZfbLAMTek9_bt4R5NVHPjJOvucNUdo)
